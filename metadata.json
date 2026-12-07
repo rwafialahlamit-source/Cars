@@ -1,0 +1,6 @@
+{
+  "name": "Kayan Car Rent",
+  "description": "Car rental in Cairo for your trip. Explore economy cars, sedans, SUVs, luxury vehicles, wedding cars, and airport transfers with Kayan Car Rent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
